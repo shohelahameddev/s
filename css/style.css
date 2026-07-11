@@ -1,0 +1,406 @@
+.nav-menu {
+    list-style-type: none;
+    display: flex;
+    gap: 43px;
+    align-items: center;
+    justify-content: center;
+}
+
+a {
+    text-decoration: none;
+
+}
+
+.navbar-part {
+    padding: 15px 0;
+
+}
+
+.navbar-part .nav-menu a {
+    color: #E5745D;
+    font-size: 18px;
+    font-weight: 400px;
+
+}
+
+.navbar-part .navv-btn a {
+    color: white;
+    padding: 20px 40px;
+    background: #E5745D;
+    display: inline-block;
+
+}
+
+#hero-part {
+    background-image: url(../image/background.png);
+    padding: 200px 0;
+    position: relative;
+
+}
+
+.hero-baground {
+    position: absolute;
+    top: 0;
+    right: 0;
+    height: 845px;
+
+}
+
+.hero-baground img {
+    height: 98%;
+}
+
+.hero-text {
+    position: relative;
+    z-index: 9;
+}
+
+.hero-text h1 {
+    font-family: "Vollkorn", serif;
+    font-size: 100px;
+    font-weight: 800;
+    color: #ffffff;
+}
+
+.hero-text p {
+    font-family: "Vollkorn", serif;
+    font-size: 20px;
+    width: 700px;
+    font-weight: 400;
+    color: rgba(255, 255, 255, 0.5);
+    margin-top: 14px;
+    margin-bottom: 50px;
+}
+
+.hero-text .highlight {
+    font-family: "Vollkorn", serif;
+    font-size: 20px;
+    font-weight: 600;
+    color: #ffffff
+}
+
+.hero-btn a {
+    color: white;
+    padding: 20px 40px;
+    background: #E5745D;
+    display: inline-block;
+}
+
+.my-service {
+    background: #F5F5F5;
+}
+
+.my-service h4 {
+    font-family: "Vollkorn", serif;
+    font-size: 18px;
+    font-weight: 400;
+    color: #E5745D;
+    padding-top: 220px;
+    margin-bottom: 11px;
+}
+
+.my-service h2 {
+    font-family: "Vollkorn", serif;
+    font-size: 50px;
+    font-weight: 500;
+    margin-bottom: 40px;
+
+}
+
+.service-text {
+    text-align: center;
+}
+
+.my-service .card {
+    width: 370px;
+    padding-top: 50px;
+    background: #ffffff;
+    padding-left: 30px;
+
+}
+
+.my-service .card h3 {
+
+    font-family: "Vollkorn", serif;
+    font-size: 24px;
+    font-weight: 800;
+    color: #00413D;
+    padding-top: 26px;
+
+
+}
+
+.my-service .card p {
+    font-family: "Jost", sans-serif;
+    color: rgba(0, 65, 61, 0.7);
+    font-size: 14px;
+    font-weight: 400;
+    padding-bottom: 30px;
+    width: 245px;
+
+}
+
+.my-service .card img {
+    width: 68px;
+    height: 68px;
+
+}
+
+.my-service .all-card {
+    display: flex;
+    gap: 30px;
+    padding-bottom: 120px;
+}
+
+.my-service .all-card i {
+
+    padding-bottom: 50px;
+}
+
+.about-me {
+    background: #F5F5F5;
+}
+.about-me .col-lg-2 {
+    flex: 0 0 auto;
+    width: 14.666667%;
+}
+.about-me .col-lg-4 {
+    flex: 0 0 auto;
+    width: 30.333333%;
+}
+
+.about-me .col-lg-4 img {
+    padding-bottom: 120px;
+}
+
+.about-me .about-me-btn a {
+    color: white;
+    padding: 20px 40px;
+    background: #E5745D;
+    display: inline-block;
+
+}
+
+.about-me h5 {
+    font-family: "Vollkorn", serif;
+    font-size: 18px;
+    font-weight: 500;
+    color: #E5745D;
+    padding-top: 29px;
+    padding-bottom: 15px;
+}
+
+.about-me h2 {
+    font-family: "Vollkorn", serif;
+    font-size: 50px;
+    font-weight: 500;
+    color: #00413D;
+    padding-bottom: 4px;
+}
+
+.about-me p {
+    font-family: "Jost", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: rgba(0, 65, 61, 0.7);
+    width: 570px;
+    line-height: 26px;
+}
+
+.about-me .botom-gap {
+    margin-bottom: 30px;
+    display: block;
+}
+
+.about-me a {
+    font-family: "Jost", sans-serif;
+    font-size: 18px;
+    font-weight: 500;
+    color: #00413D;
+
+}
+
+.chart {
+    background: #f5f5f5;
+
+}
+
+.chart .chart-part {
+    display: flex;
+    text-align: center;
+    gap: 30px;
+
+
+
+}
+
+
+.chart .chart-part .chart-one {
+    width: 270px;
+    height: 282px;
+    background: #ffffff;
+    
+}
+.chart .chart-part .chart-one img {
+    padding-top: 30px;
+    padding-left: 50px;
+}
+
+.chart .chart-part .chart-two  {
+    width: 270px;
+    height: 282px;
+    background: #ffffff;
+  
+   
+}
+.chart .chart-part .chart-two img {
+    
+    padding-top: 30px;
+    padding-left: 50px;
+}
+
+.chart .chart-part .chart-tree {
+    width: 270px;
+    height: 282px;
+    background: #ffffff;
+    
+}
+.chart .chart-part .chart-tree img {
+   
+    padding-top: 30px;
+    padding-left: 50px;
+}
+
+.chart .chart-part .chart-four {
+    width: 270px;
+    height: 282px;
+    background: #ffffff;
+    
+}
+.chart .chart-part .chart-four img{
+    
+    padding-top: 30px;
+    padding-left: 50px;
+}
+
+.chart .chart-part h3 {
+    font-family: "Vollkorn", serif;
+    font-size: 26px;
+    font-weight: 500;
+    color: #E5745D;
+    width: 270px;
+    padding-top: 25px;
+    padding-bottom: 25px;
+    
+    
+
+}
+
+
+.recent-pjt {
+    background: #F5F5F5;
+}
+
+.recent-pjt .recent-text h3 {
+    color: #E5745D;
+    font-size: 18px;
+    font-weight: 500;
+    font-family: "Vollkorn", serif;
+    padding-top: 72px;
+    padding-left: 72px;
+}
+
+.recent-pjt .recent-text h1 {
+    color: #00413D;
+    font-size: 50px;
+    font-weight: 500;
+    font-family: "Vollkorn", serif;
+    padding-bottom: 40px;
+}
+
+.recent-card h4 {
+    color: #E5745D;
+    font-size: 16px;
+    font-weight: 500;
+    font-family: "Vollkorn", serif;
+    padding-top: 20px;
+    padding-bottom: 10px;
+
+}
+
+.recent-card h2 {
+    color: #00413D;
+    font-size: 24px;
+    font-weight: 500;
+    font-family: "Vollkorn", serif;
+    padding-bottom: 10px;
+    width: 302px;
+
+}
+
+.recent-card p {
+    color: #00413D;
+    font-size: 16px;
+    font-weight: 400;
+    font-family: "Jost", sans-serif;
+    width: 290px;
+}
+
+.recent-card {
+    display: block;
+    display: flex;
+    gap: 30px;
+}
+
+.recent-card .text-part {
+    padding-left: 30px;
+    background: #ffffff;
+}
+
+.explore-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 60px;
+    padding-bottom: 168px;
+
+}
+
+.explore-btn a {
+    font-family: "Jost", sans-serif;
+    font-size: 18px;
+    width: 500;
+    color: white;
+    padding: 20px 40px;
+    background: #E5745D;
+    display: inline-block;
+}
+
+.recent-card h3 {
+    font-family: "Jost", sans-serif;
+    font-size: 18px;
+    width: 400;
+    color: #00413D;
+    padding-bottom: 30px;
+}
+.my-protfolio {
+    background: #f5f5f5;
+    
+}
+.my-protfolio .protfolio-text{
+    
+    justify-content: center;
+   align-items: center;
+   text-align: center;
+}
+.my-protfolio .protfolio-text ul{
+    display: flex;
+   gap: 33px;
+   text-decoration: none;
+   list-style: none;
+   
+   justify-content: center;
+   align-items: center;
+   text-align: center;
+   
+}
